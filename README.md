@@ -1,1 +1,1 @@
-# ChatGPT
+# NovaMind AI bot
